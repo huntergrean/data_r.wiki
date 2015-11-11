@@ -7,7 +7,11 @@
 * A strainer
 * Cheese cloth or paper towels
 * Cooking thermometer is helpful for the first few times
+
+
 ## Instructions
+
+
 1. Pour milk into pot. Cover and leave on stove until 80°C || 180°F. If you do not have a cooking thermometer, you will know when it has reached this approximate temperature because bubbles will begin to form on the top of the milk
 2. Pour the heated milk into the slow cooker pot and place it in the fridge and cover it. Let it cool until it reaches approximate 45°C || 110°F. If you do not have a cooking thermometer, you will know when it has reached this approximate temperature because the milk will still be very warm but cool enough for you to keep your hand on the container without being burned.
 3. After reaching 45°C || 110°F, take the now very warm milk (no longer dangerously hot) and mix in the yogurt completely.
